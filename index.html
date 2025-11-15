@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Theme Toggler</title>
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial;
+      transition: background 0.5s, color 0.5s;
+    }
+    .dark {
+      background-color: #222;
+      color: white;
+    }
+    button {
+      padding: 10px 20px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Theme Toggler</h1>
+  <button id="toggleBtn">Switch to Dark Mode</button>
+
+  <script>
+    const btn = document.getElementById('toggleBtn');
+    let darkMode = false;
+
+    btn.addEventListener('click', () => {
+      document.body.classList.toggle('dark');
+      darkMode = !darkMode;
+
+      // button text change karna
+      btn.textContent = darkMode ? 'Switch to Light Mode' : 'Switch to Dark Mode';
+    });
+  </script>
+</body>
+</html>
